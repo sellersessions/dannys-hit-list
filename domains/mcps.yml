@@ -200,6 +200,16 @@ specialized:
 # ============================================
 
 management:
+  - name: modelcontextprotocol/inspector
+    url: https://github.com/modelcontextprotocol/inspector
+    description: Official MCP Inspector tool for debugging and testing MCP servers
+    stars: Official
+    updated: 2025-12
+    license: MIT
+    tags: [official, mcp, debugging, tools]
+    use_case: Debug and test MCP implementations
+    priority: high
+    verified: true
   - name: wojtyniak/mcp-mcp
     url: https://github.com/wojtyniak/mcp-mcp
     description: MCP tool discovery and orchestration
