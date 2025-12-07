@@ -1,0 +1,209 @@
+# Danny's Hit List - Amazon Seller Tools
+# A curation of the very best tools and resources
+# Last updated: 2025-12-07
+
+domain: amazon-seller
+description: GitHub repos for Amazon FBA/FBM sellers, including TikTok Shop cross-selling
+min_stars_general: 100
+min_stars_niche: 20
+last_curated: 2025-12-07
+
+# ============================================
+# AMAZON SP-API (Selling Partner API)
+# ============================================
+
+sp_api:
+  - name: saleweaver/python-amazon-sp-api
+    url: https://github.com/saleweaver/python-amazon-sp-api
+    description: Python wrapper for Amazon SP-API - the best Python option
+    stars: 609
+    updated: 2025-12-07
+    license: MIT
+    tags: [python, sp-api, wrapper, sdk]
+    use_case: Python development with SP-API
+    priority: essential
+    verified: true
+    notes: 248 forks, actively maintained
+
+# ============================================
+# INVENTORY & CATALOG MANAGEMENT
+# ============================================
+
+inventory:
+  - name: amzn/amazon-sp-api-php
+    url: https://github.com/clousale/amazon-sp-api-php
+    description: Full-featured PHP library for catalog management
+    stars: 150+
+    updated: 2025-10
+    license: MIT
+    tags: [php, catalog, inventory, listings]
+    use_case: Product listing management
+
+# ============================================
+# PPC & ADVERTISING
+# ============================================
+
+advertising:
+  - name: amzn/amazon-ads-api-php-sdk
+    url: https://github.com/amazon-ads/amazon-ads-api-php-sdk
+    description: Official Amazon Ads API SDK
+    stars: 100+
+    updated: 2025-11
+    license: Apache-2.0
+    tags: [official, advertising, ppc, php]
+    use_case: PPC campaign management
+    priority: high
+
+# ============================================
+# ANALYTICS & REPORTING
+# ============================================
+
+analytics:
+  - name: barretlee/amz-tools
+    url: https://github.com/barretlee/amz-tools
+    description: Amazon seller analytics tools
+    stars: 50+
+    updated: 2025-09
+    license: MIT
+    tags: [analytics, reporting, data]
+    use_case: Sales analytics and reporting
+    status: niche
+
+# ============================================
+# MULTI-CHANNEL SELLING
+# ============================================
+
+multi_channel:
+  - name: none-listed-yet
+    url: placeholder
+    description: Awaiting curation - multi-channel inventory sync tools
+    tags: [multi-channel, inventory, sync]
+    status: pending
+
+# ============================================
+# TIKTOK SHOP INTEGRATION
+# ============================================
+
+tiktok_shop:
+  - name: TikTok/tiktok-shop-sdk
+    url: https://github.com/tiktok/tiktok-shop-sdk
+    description: Official TikTok Shop SDK (if available)
+    stars: TBD
+    updated: TBD
+    license: TBD
+    tags: [official, tiktok, shop, sdk]
+    use_case: TikTok Shop API integration
+    status: needs_verification
+
+# ============================================
+# WORKFLOW AUTOMATION (N8N)
+# ============================================
+
+automation:
+  - name: n8n-io/n8n
+    url: https://github.com/n8n-io/n8n
+    description: Workflow automation platform
+    stars: 50000+
+    updated: 2025-12
+    license: Fair-code
+    tags: [automation, workflow, integration]
+    use_case: Connect Amazon with other platforms
+    priority: high
+    notes: Self-hostable, extensive Amazon nodes
+
+  - name: Zie619/n8n-workflows
+    url: https://github.com/Zie619/n8n-workflows
+    description: 186+ pre-built N8N workflows
+    stars: 100+
+    updated: 2025-10
+    license: MIT
+    tags: [n8n, workflows, templates]
+    use_case: Ready-made automation templates
+    includes:
+      - e-commerce integrations
+      - inventory sync
+      - order management
+      - reporting automation
+
+# ============================================
+# CONTENT & LISTING OPTIMIZATION
+# ============================================
+
+content:
+  - name: none-listed-yet
+    url: placeholder
+    description: Awaiting curation - listing optimization tools
+    tags: [listings, optimization, a+content]
+    status: pending
+
+# ============================================
+# REVIEW & FEEDBACK MANAGEMENT
+# ============================================
+
+reviews:
+  - name: none-listed-yet
+    url: placeholder
+    description: Awaiting curation - review monitoring tools
+    tags: [reviews, feedback, monitoring]
+    status: pending
+
+# ============================================
+# PRICING & REPRICING
+# ============================================
+
+pricing:
+  - name: none-listed-yet
+    url: placeholder
+    description: Awaiting curation - repricing tools
+    tags: [pricing, repricing, buy-box]
+    status: pending
+
+# ============================================
+# FBA & LOGISTICS
+# ============================================
+
+fba:
+  - name: none-listed-yet
+    url: placeholder
+    description: Awaiting curation - FBA management tools
+    tags: [fba, shipping, logistics]
+    status: pending
+
+# ============================================
+# BRAND & IP PROTECTION
+# ============================================
+
+brand_protection:
+  - name: none-listed-yet
+    url: placeholder
+    description: Awaiting curation - brand protection tools
+    tags: [brand, ip, protection, monitoring]
+    status: pending
+
+# ============================================
+# RESEARCH TOOLS
+# ============================================
+
+research:
+  - name: none-listed-yet
+    url: placeholder
+    description: Awaiting curation - product research tools
+    tags: [research, product-research, market-analysis]
+    status: pending
+
+# ============================================
+# NOTES
+# ============================================
+
+# This domain needs significant curation work.
+# Many Amazon seller tools are:
+# - Paid SaaS products (Helium 10, Jungle Scout, SellerApp)
+# - Private/proprietary
+# - Low quality/unmaintained
+#
+# Focus areas for future curation:
+# 1. SP-API wrappers in various languages
+# 2. Open-source analytics dashboards
+# 3. N8N workflow templates for Amazon
+# 4. TikTok Shop integration tools
+# 5. Multi-channel inventory sync

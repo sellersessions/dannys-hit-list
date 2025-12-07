@@ -1,0 +1,23 @@
+# Danny's Hit List - Inbox
+# Quick-add items awaiting curation review
+# Last updated: 2025-12-07
+
+# ============================================
+# HOW TO ADD ITEMS
+# ============================================
+# From mobile/Copilot, say:
+# "Add to inbox: [url] - [brief description]"
+#
+# Format:
+# - url: https://github.com/owner/repo
+#   found: YYYY-MM-DD
+#   context: Why you found this / what you were researching
+#   suggested_domain: claude-code | mcps | amazon-seller | tiktok
+
+# ============================================
+# PENDING REVIEW
+# ============================================
+
+pending:
+  # Add items below this line
+  []

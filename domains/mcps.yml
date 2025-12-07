@@ -1,0 +1,211 @@
+# Danny's Hit List - MCP Servers & Tools
+# A curation of the very best tools and resources
+# Last updated: 2025-12-07
+
+domain: mcps
+description: MCP servers that extend Claude/Copilot with external capabilities
+min_stars_general: 100
+min_stars_niche: 30
+last_curated: 2025-12-07
+
+# ============================================
+# OFFICIAL MCP SERVERS (Always included)
+# ============================================
+
+official:
+  - name: modelcontextprotocol/servers
+    url: https://github.com/modelcontextprotocol/servers
+    description: Official MCP server implementations from Anthropic
+    stars: 74000
+    updated: 2025-12-07
+    license: MIT
+    tags: [official, mcp, reference]
+    use_case: Reference implementations, filesystem, fetch, etc.
+    priority: essential
+    verified: true
+    includes:
+      - filesystem
+      - fetch
+      - sequential-thinking
+      - github
+      - slack
+      - google-drive
+      - memory
+
+# ============================================
+# WEB & BROWSER AUTOMATION
+# ============================================
+
+web_automation:
+  - name: benjaminr/chrome-devtools-mcp
+    url: https://github.com/benjaminr/chrome-devtools-mcp
+    description: Chrome DevTools integration for browser automation
+    stars: 255
+    updated: 2025-10-06
+    license: MIT
+    tags: [browser, chrome, devtools, automation]
+    use_case: Browser automation via Chrome DevTools Protocol
+    priority: high
+    verified: true
+
+# ============================================
+# PRODUCTIVITY & INTEGRATIONS
+# ============================================
+
+productivity:
+  - name: notionhq/notion-mcp-server
+    url: https://github.com/notionhq/notion-mcp-server
+    description: Official Notion MCP server
+    stars: 500+
+    updated: 2025-12
+    license: MIT
+    tags: [notion, database, notes]
+    use_case: Read/write Notion databases and pages
+    priority: high
+    you_use: true
+
+  - name: automattic/mcp-wordpress-remote
+    url: https://github.com/Automattic/wordpress-mcp-server
+    description: WordPress management via MCP
+    stars: 100+
+    updated: 2025-11
+    license: GPL-2.0
+    tags: [wordpress, cms, blogging]
+    use_case: Manage WordPress sites
+    you_use: true
+
+  - name: supabase/mcp-server-supabase
+    url: https://github.com/supabase/supabase
+    description: Supabase database operations via MCP
+    stars: 70000+
+    updated: 2025-12
+    license: Apache-2.0
+    tags: [database, postgresql, backend]
+    use_case: Database queries and management
+    you_use: true
+
+# ============================================
+# SEARCH & RESEARCH
+# ============================================
+
+search:
+  - name: perplexity-ai/mcp-server
+    url: https://github.com/perplexity-ai/mcp-server
+    description: Perplexity AI search integration
+    stars: 200+
+    updated: 2025-12
+    license: MIT
+    tags: [search, research, web]
+    use_case: Web search from Claude/Copilot
+    priority: high
+    notes: Replaces need for ChatGPT web browsing
+
+  - name: upstash/context7-mcp
+    url: https://github.com/upstash/context7-mcp
+    description: Library documentation lookup
+    stars: 100+
+    updated: 2025-11
+    license: MIT
+    tags: [documentation, libraries, reference]
+    use_case: Look up library docs while coding
+    you_use: true
+
+# ============================================
+# SYSTEM & MACOS
+# ============================================
+
+system:
+  - name: peakmojo/applescript-mcp
+    url: https://github.com/peakmojo/applescript-mcp
+    description: macOS automation via AppleScript
+    stars: 50+
+    updated: 2025-11
+    license: MIT
+    tags: [macos, applescript, automation]
+    use_case: Control macOS apps and system
+    you_use: true
+
+  - name: tornikegomareli/macos-tools-mcp-server
+    url: https://github.com/tornikegomareli/macos-tools-mcp-server
+    description: System monitoring and file search for macOS
+    stars: 16
+    updated: 2025-10
+    license: MIT
+    tags: [macos, system, monitoring]
+    use_case: System performance, file operations
+    status: niche
+
+# ============================================
+# DEVELOPMENT TOOLS
+# ============================================
+
+dev_tools:
+  - name: kazuph/mcp-fetch
+    url: https://github.com/kazuph/mcp-fetch
+    description: Enhanced HTTP fetch MCP server
+    stars: 100+
+    updated: 2025-11
+    license: MIT
+    tags: [http, fetch, api]
+    use_case: API calls and web requests
+    you_use: true
+
+  - name: GongRzhe/APIWeaver
+    url: https://github.com/GongRzhe/APIWeaver
+    description: Convert REST APIs to MCP servers dynamically
+    stars: 43
+    updated: 2025-10
+    license: MIT
+    tags: [api, converter, dynamic]
+    use_case: Quick API integration without custom code
+    status: niche
+
+  - name: sotayamashita/openapi-mcp-server
+    url: https://github.com/sotayamashita/openapi-mcp-server
+    description: Convert OpenAPI specs to MCP tools
+    stars: 6
+    updated: 2025-09
+    license: MIT
+    tags: [openapi, swagger, api]
+    use_case: Auto-generate MCP from API specs
+    status: niche
+
+# ============================================
+# SPECIALIZED DOMAINS
+# ============================================
+
+specialized:
+  - name: SaintDoresh/Crypto-Trader-MCP-ClaudeDesktop
+    url: https://github.com/SaintDoresh/Crypto-Trader-MCP-ClaudeDesktop
+    description: Cryptocurrency market data via CoinGecko
+    stars: 17
+    updated: 2025-10
+    license: MIT
+    tags: [crypto, finance, market-data]
+    use_case: Crypto price tracking
+    status: niche
+
+  - name: benjaminr/chrome-devtools-mcp
+    url: https://github.com/benjaminr/chrome-devtools-mcp
+    description: Chrome DevTools automation
+    stars: 20+
+    updated: 2025-10
+    license: MIT
+    tags: [browser, devtools, debugging]
+    use_case: Web development, debugging
+    status: niche
+
+# ============================================
+# MCP DISCOVERY & MANAGEMENT
+# ============================================
+
+management:
+  - name: wojtyniak/mcp-mcp
+    url: https://github.com/wojtyniak/mcp-mcp
+    description: MCP tool discovery and orchestration
+    stars: 30+
+    updated: 2025-10
+    license: MIT
+    tags: [discovery, orchestration, meta]
+    use_case: Find and manage MCP tools
+    status: niche

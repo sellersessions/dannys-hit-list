@@ -1,0 +1,62 @@
+# Danny's Hit List - Claude Code Tools
+# A curation of the very best tools and resources
+# Last updated: 2025-12-07
+
+domain: claude-code
+description: Official and community tools for Claude Code development
+min_stars_general: 100
+min_stars_niche: 30
+last_curated: 2025-12-07
+
+# ============================================
+# OFFICIAL ANTHROPIC (Always included)
+# ============================================
+
+official:
+  - name: anthropics/anthropic-sdk-python
+    url: https://github.com/anthropics/anthropic-sdk-python
+    description: Official Python SDK for Claude API
+    stars: 2491
+    updated: 2025-12-07
+    license: MIT
+    tags: [sdk, python, official, api]
+    use_case: Foundation for all Python Claude integrations
+    priority: essential
+    verified: true
+
+  - name: anthropics/anthropic-sdk-typescript
+    url: https://github.com/anthropics/anthropic-sdk-typescript
+    description: Official TypeScript/JavaScript SDK for Claude API
+    stars: 800+
+    updated: 2025-12
+    license: MIT
+    tags: [sdk, typescript, javascript, official, api]
+    use_case: Foundation for Node.js/browser Claude integrations
+    priority: essential
+
+  - name: anthropics/courses
+    url: https://github.com/anthropics/courses
+    description: Official Anthropic educational courses and tutorials
+    stars: 5000+
+    updated: 2025-12
+    license: CC-BY-4.0
+    tags: [education, tutorials, official, learning]
+    use_case: Learning Claude best practices, prompt engineering
+    priority: reference
+
+# ============================================
+# PROXY & ROUTING TOOLS
+# ============================================
+
+routing:
+  - name: automazeio/vibeproxy
+    url: https://github.com/automazeio/vibeproxy
+    description: Native macOS menu bar app for Claude Pro subscriptions
+    stars: 484
+    updated: 2025-12-07
+    license: MIT
+    tags: [proxy, macos, menu-bar]
+    use_case: Use Claude subscription with other tools
+    notes: macOS only
+    priority: high
+    verified: true

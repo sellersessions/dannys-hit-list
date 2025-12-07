@@ -1,0 +1,59 @@
+# Danny's Hit List - Rejected Items
+# Items reviewed but not meeting curation criteria
+# Last updated: 2025-12-07
+
+# ============================================
+# REJECTION REASONS
+# ============================================
+# - low_stars: Below minimum star threshold
+# - inactive: No updates in 12+ months  
+# - duplicate: Better alternative exists
+# - abandoned: Archived or clearly unmaintained
+
+# ============================================
+# REJECTED ITEMS (From initial curation)
+# ============================================
+
+rejected:
+  - url: https://github.com/Abhi5h3k/MCP-Email-Verify
+    reviewed: 2025-12-07
+    stars: 2
+    reason: low_stars
+    notes: Too low, inactive
+
+  - url: https://github.com/coding4vinayak/aw-ai-agent-fleet
+    reviewed: 2025-12-07
+    stars: 2
+    reason: low_stars
+
+  - url: https://github.com/Eddym06/n8n-ai-assistant
+    reviewed: 2025-12-07
+    stars: 1
+    reason: low_stars
+
+  - url: https://github.com/EricRollei/ai-tools-framework
+    reviewed: 2025-12-07
+    stars: 1
+    reason: low_stars
+
+  - url: https://github.com/ExpertVagabond/zetachain-mcp
+    reviewed: 2025-12-07
+    stars: 1
+    reason: low_stars
+
+  - url: https://github.com/imjoshnewton/clickup-automation
+    reviewed: 2025-12-07
+    stars: 0
+    reason: low_stars
+    notes: Zero stars
+
+  - url: https://github.com/justmy2satoshis/crypto-skills-mcp
+    reviewed: 2025-12-07
+    stars: 0
+    reason: low_stars
+    notes: Zero stars
+
+  - url: https://github.com/JonseyFTW/SleeperMCP
+    reviewed: 2025-12-07
+    stars: 1
+    reason: low_stars
